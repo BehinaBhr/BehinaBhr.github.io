@@ -10,7 +10,7 @@ const Summary = () => {
         <div className="summary__info">
           <div className="summary__info-starter">"Hello, World!"</div>
           <div className="summary__info-main">
-            I'm Behina <span className="summary__info-main-expand">Bahramasari</span>
+            I'm Behina <span className="summary__info-main-expand">Bahramsari</span>
           </div>
           <div className="summary__info-extra">
             Educational Technology, Youth STEM, Software & Community Support Professional
