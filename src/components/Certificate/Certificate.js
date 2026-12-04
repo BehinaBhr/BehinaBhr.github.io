@@ -10,6 +10,8 @@ const Certificate = () => {
         <CertificateSlider data={CertificateElements} />
       </section>
       <ul className="certificate__list">
+    <li>Responsible Adult - YMCA BC (Issued Nov 2026)</li>
+    <li>Intermediate First Aid and CPR C/AED - Canadian Red Cross (Issued Nov 2026, expires Nov 21, 2029)</li>
         <li>Google AI Essential - Coursera</li>
         <li>100 Days of Code: The Complete Python Pro Bootcamp - Udemy</li>
         <li>AWS Essential Training for Developers - LinkedIn</li>
