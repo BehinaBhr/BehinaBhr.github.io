@@ -1,8 +1,18 @@
 let TimelineElements = [
   {
+    id: 12,
+    title: "Activity Leader, Support & Inclusion",
+    location: "Moody YMCA Kids Club, Port Moody, BC",
+    date: "Nov 2026 - Present",
+    icon: "work",
+    description:
+    "At Moody YMCA Kids Club, I help school-age children feel safe, included and confident in before- and after-school routines. My work centres on predictable transitions, calm redirection and small supports that make group play accessible - from visual cues to quieter spaces when a child needs to reset.",
+  },
+  {
     id: 11,
     title: "Youth STEM & Activity Program Manager & Head Instructor",
     location: "Zebra Robotics",
+  
     locationLink: "https://www.zebrarobotics.com/",
     date: "Sep 2025 - Present",
     icon: "work",
