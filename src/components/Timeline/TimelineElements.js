@@ -6,7 +6,7 @@ let TimelineElements = [
     date: "Nov 2026 - Present",
     icon: "work",
     description:
-    "At Moody YMCA Kids Club, I help school-age children feel safe, included and confident in before- and after-school routines. My work centres on predictable transitions, calm redirection and small supports that make group play accessible - from visual cues to quieter spaces when a child needs to reset.",
+    "I provide individualized support and positive behaviour support so every child can join inclusive play, feel safe and confident, and belong in before- and after-school routines at Moody YMCA Kids Club."
   },
   {
     id: 11,
