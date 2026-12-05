@@ -13,7 +13,7 @@ const Summary = () => {
             I'm Behina <span className="summary__info-main-expand">Bahramsari</span>
           </div>
           <div className="summary__info-extra">
-            Educational Technology, Youth STEM, Software & Community Support Professional
+            Support professional helping children, youth and families learn and grow through STEM education and inclusive community belonging — with psychology at the core and digital tools in hand.
             <br />
           </div>
         </div>
