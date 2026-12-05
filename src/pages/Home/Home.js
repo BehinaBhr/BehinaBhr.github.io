@@ -10,14 +10,13 @@ const Home = () => {
   return (
     <div className="home">
       <Summary />
-
       <section className="home__section">
         <h2 className="home__section-title">🔦 Spotlight</h2>
         <div className="home__section-content home__section-content--spotlight">
-          A diligent and quick lifelong learner with a background in Software Engineering, Psychology, Youth STEM
-          Education, and Community Support, skilled in creating people-centred digital solutions, supporting inclusive
-          learning experiences, and solving practical problems by leveraging a unique transferable skill set honed across
-          a well-rounded career journey.
+          A diligent, quick lifelong learner leveraging a unique, transferable
+          skill set — honed across a well-rounded career journey blending
+          psychology and software engineering — to create practical,
+          people-centred solutions for diverse needs.
           <Link className="home__section-content-button" to="/about">
             <button>More About Me</button>
           </Link>
@@ -38,7 +37,7 @@ const Home = () => {
         <Cards />
       </section>
 
-      <Open />
+        <Open />
     </div>
   );
 };
