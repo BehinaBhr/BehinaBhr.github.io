@@ -26,13 +26,7 @@ const Home = () => {
       <section className="home__section">
         <h2 className="home__section-title">💁🏻‍♀️ Expertise</h2>
         <div className="home__section-content home__section-content--expertise">
-          My interdisciplinary expertise in psychology-informed problem-solving, programming fundamentals, and
-          user-centred digital support is complemented by hands-on experience across diverse service-focused roles,
-          including freelance web development and design, Youth STEM education, community program support, customer
-          service, and administrative coordination. Through ongoing learning and academic studies, I have developed a
-          well-rounded ability to communicate clearly with people across different ages and technical backgrounds,
-          support inclusive learning environments, and contribute effectively in fast-paced teams, equipping me to be a
-          valuable asset in a wide range of professional settings.
+          My well-rounded expertise in psychology-informed problem-solving, user-centred digital support, inclusive school-age STEM education, and community program management is complemented by hands-on experience across diverse service-focused roles since 2019, alongside ongoing learning and academic studies. This equips me to be a valuable asset in a wide range of professional settings.
         </div>
         <Cards />
       </section>
